@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="label"><title id="label">从过零到换相，等多久？</title><g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="960" height="410" fill="#f7fafc" rx="0"/>
+<rect x="38" y="33" width="12" height="20" fill="#087669" rx="2"/>
+<text x="65" y="51" text-anchor="start" font-size="21" fill="#087669" font-weight="700">MCXA153   /   AM32     •     2 MHz</text>
+<text x="38" y="103" text-anchor="start" font-size="34" fill="#142b42" font-weight="700">从过零到换相，等多久？</text>
+<rect x="68" y="194" width="400" height="55" fill="#dbe4f6" rx="3"/>
+<rect x="468" y="194" width="300" height="55" fill="#cdebe3" rx="3"/>
+<rect x="768" y="194" width="100" height="55" fill="#ffe2ce" rx="3"/>
+<text x="268" y="231" text-anchor="middle" font-size="25" fill="#265fc2" font-weight="700">前半扇区  500 μs</text>
+<text x="618" y="231" text-anchor="middle" font-size="25" fill="#087669" font-weight="700">等待  375 μs</text>
+<text x="818" y="231" text-anchor="middle" font-size="25" fill="#ad480d" font-weight="700">125</text>
+<path d="M68.0 169 L68.0 267" fill="none" stroke="#142b42" stroke-width="3" stroke-dasharray="none"/>
+<text x="68.0" y="159" text-anchor="start" font-size="23" fill="#142b42" font-weight="700">换相</text>
+<text x="68.0" y="299" text-anchor="start" font-size="24" fill="#142b42" font-weight="500">0</text>
+<path d="M468.0 169 L468.0 267" fill="none" stroke="#265fc2" stroke-width="3" stroke-dasharray="none"/>
+<text x="468.0" y="159" text-anchor="middle" font-size="23" fill="#265fc2" font-weight="700">浮空相过零</text>
+<text x="468.0" y="299" text-anchor="middle" font-size="24" fill="#265fc2" font-weight="500">500</text>
+<path d="M768.0 169 L768.0 267" fill="none" stroke="#087669" stroke-width="3" stroke-dasharray="none"/>
+<text x="768.0" y="159" text-anchor="end" font-size="23" fill="#087669" font-weight="700">提前换相</text>
+<text x="768.0" y="299" text-anchor="end" font-size="24" fill="#087669" font-weight="500">875</text>
+<path d="M868.0 169 L868.0 267" fill="none" stroke="#ad480d" stroke-width="3" stroke-dasharray="none"/>
+<text x="868.0" y="159" text-anchor="middle" font-size="23" fill="#ad480d" font-weight="700">原定</text>
+<text x="868.0" y="299" text-anchor="middle" font-size="24" fill="#ad480d" font-weight="500">1000</text>
+<text x="38" y="363" text-anchor="start" font-size="24" fill="#4a6174" font-weight="500">时间单位 μs    /    60° 扇区用时 1000 μs，提前 125 μs 对应 7.5°</text>
+</g></svg>
