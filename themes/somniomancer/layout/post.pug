@@ -40,9 +40,14 @@ block content
         != page.content
       aside.post-aside
         .aside-card
-          span.aside-label RECORD STATUS
-          strong= page.project === true ? 'PROJECT' : 'ARTICLE'
-          p 正文、代码块、图片与表格沿用原文章；这里补充阅读轨迹与项目上下文。
+          if page.control_mode
+            span.aside-label CONTROL
+            strong= page.control_mode
+            p= page.feedback
+          else
+            span.aside-label RECORD STATUS
+            strong= page.project === true ? 'PROJECT' : 'ARTICLE'
+            p 正文、代码块、图片与表格沿用原文章；这里补充阅读轨迹与项目上下文。
         if page.toc !== false
           - const tocMarkup = toc(page.content, { list_number: false, max_depth: 3, min_depth: 1 })
           if tocMarkup && tocMarkup.length

@@ -32,7 +32,7 @@
 
   <rect width="1280" height="930" fill="#f7f9fc"/>
   <text x="34" y="43" class="title">AM32 在 MCXA153VFM 上的软件控制与外设路径</text>
-  <text x="35" y="68" class="subtitle">按 CUSTOM_A153VFM 与 Mcu/a153 源码整理；展示软件事件关系，不代表实物 BOM 或线路核验</text>
+  <text x="35" y="68" class="subtitle">油门决定输出占空比，浮空相的反电动势决定换相时刻。</text>
 
   <text x="35" y="112" class="lane">1. 指令输入 → 占空比 → 六步功率输出</text>
 
@@ -156,5 +156,5 @@
   <text x="1045" y="800" text-anchor="middle" class="box-text">斜坡更新 1 kHz（每 20 个控制节拍）</text>
   <text x="1045" y="824" text-anchor="middle" class="box-text">EEPROM 配置还可进一步收紧上限</text>
 
-  <text x="34" y="900" class="small">图中引脚与时钟均指当前固件 target 配置。实际板卡连接及焊接器件型号需以实物核对结果为准。</text>
+  <text x="34" y="900" class="small">CUSTOM_A153VFM  ·  CTIMER0 捕获输入，CTIMER2 测量过零间隔，CTIMER1 安排下一次换相。</text>
 </svg>
