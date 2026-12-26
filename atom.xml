@@ -3,11 +3,11 @@
   <title>Direject</title>
   
   <subtitle>嵌入式 / 硬件 / 工程实践</subtitle>
-  <link href="https://passengerdong.github.io/atom.xml" rel="self"/>
+  <link href="https://dongjingnan-nexthub.github.io/atom.xml" rel="self"/>
   
-  <link href="https://passengerdong.github.io/"/>
+  <link href="https://dongjingnan-nexthub.github.io/"/>
   <updated>2026-10-23T09:36:49.577Z</updated>
-  <id>https://passengerdong.github.io/</id>
+  <id>https://dongjingnan-nexthub.github.io/</id>
   
   <author>
     <name>Direject</name>
@@ -18,8 +18,8 @@
   
   <entry>
     <title>把 AM32 移植到 MCXA153VFM：外设适配与六步无感控制</title>
-    <link href="https://passengerdong.github.io/articles/am32-mcxa153vfm-esc-port/"/>
-    <id>https://passengerdong.github.io/articles/am32-mcxa153vfm-esc-port/</id>
+    <link href="https://dongjingnan-nexthub.github.io/articles/am32-mcxa153vfm-esc-port/"/>
+    <id>https://dongjingnan-nexthub.github.io/articles/am32-mcxa153vfm-esc-port/</id>
     <published>2026-10-23T12:00:00.000Z</published>
     <updated>2026-10-23T09:36:49.577Z</updated>
     
@@ -34,21 +34,21 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
     
-    <category term="BLDC" scheme="https://passengerdong.github.io/tags/BLDC/"/>
+    <category term="BLDC" scheme="https://dongjingnan-nexthub.github.io/tags/BLDC/"/>
     
-    <category term="AM32" scheme="https://passengerdong.github.io/tags/AM32/"/>
+    <category term="AM32" scheme="https://dongjingnan-nexthub.github.io/tags/AM32/"/>
     
-    <category term="NXP" scheme="https://passengerdong.github.io/tags/NXP/"/>
+    <category term="NXP" scheme="https://dongjingnan-nexthub.github.io/tags/NXP/"/>
     
   </entry>
   
   <entry>
     <title>硬件通用面试题锦集</title>
-    <link href="https://passengerdong.github.io/articles/hardware-interview-qa/"/>
-    <id>https://passengerdong.github.io/articles/hardware-interview-qa/</id>
+    <link href="https://dongjingnan-nexthub.github.io/articles/hardware-interview-qa/"/>
+    <id>https://dongjingnan-nexthub.github.io/articles/hardware-interview-qa/</id>
     <published>2026-10-20T16:00:00.000Z</published>
     <updated>2026-10-21T08:48:16.780Z</updated>
     
@@ -61,25 +61,25 @@
     
     
     
-    <category term="面试" scheme="https://passengerdong.github.io/categories/%E9%9D%A2%E8%AF%95/"/>
+    <category term="面试" scheme="https://dongjingnan-nexthub.github.io/categories/%E9%9D%A2%E8%AF%95/"/>
     
     
-    <category term="面试" scheme="https://passengerdong.github.io/tags/%E9%9D%A2%E8%AF%95/"/>
+    <category term="面试" scheme="https://dongjingnan-nexthub.github.io/tags/%E9%9D%A2%E8%AF%95/"/>
     
-    <category term="硬件" scheme="https://passengerdong.github.io/tags/%E7%A1%AC%E4%BB%B6/"/>
+    <category term="硬件" scheme="https://dongjingnan-nexthub.github.io/tags/%E7%A1%AC%E4%BB%B6/"/>
     
-    <category term="电路基础" scheme="https://passengerdong.github.io/tags/%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/"/>
+    <category term="电路基础" scheme="https://dongjingnan-nexthub.github.io/tags/%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/"/>
     
-    <category term="电源" scheme="https://passengerdong.github.io/tags/%E7%94%B5%E6%BA%90/"/>
+    <category term="电源" scheme="https://dongjingnan-nexthub.github.io/tags/%E7%94%B5%E6%BA%90/"/>
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/tags/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/tags/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
   </entry>
   
   <entry>
     <title>电调输入电容需要多大？容量估算与固件优化</title>
-    <link href="https://passengerdong.github.io/articles/esc-input-capacitor-heating/"/>
-    <id>https://passengerdong.github.io/articles/esc-input-capacitor-heating/</id>
+    <link href="https://dongjingnan-nexthub.github.io/articles/esc-input-capacitor-heating/"/>
+    <id>https://dongjingnan-nexthub.github.io/articles/esc-input-capacitor-heating/</id>
     <published>2026-09-26T12:00:00.000Z</published>
     <updated>2026-09-26T15:09:15.533Z</updated>
     
@@ -91,27 +91,27 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
-    <category term="电源管理" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86/"/>
+    <category term="电源管理" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86/"/>
     
     
-    <category term="电源管理" scheme="https://passengerdong.github.io/tags/%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86/"/>
+    <category term="电源管理" scheme="https://dongjingnan-nexthub.github.io/tags/%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86/"/>
     
-    <category term="BLDC" scheme="https://passengerdong.github.io/tags/BLDC/"/>
+    <category term="BLDC" scheme="https://dongjingnan-nexthub.github.io/tags/BLDC/"/>
     
-    <category term="TI" scheme="https://passengerdong.github.io/tags/TI/"/>
+    <category term="TI" scheme="https://dongjingnan-nexthub.github.io/tags/TI/"/>
     
-    <category term="电调" scheme="https://passengerdong.github.io/tags/%E7%94%B5%E8%B0%83/"/>
+    <category term="电调" scheme="https://dongjingnan-nexthub.github.io/tags/%E7%94%B5%E8%B0%83/"/>
     
-    <category term="DC/DC" scheme="https://passengerdong.github.io/tags/DC-DC/"/>
+    <category term="DC/DC" scheme="https://dongjingnan-nexthub.github.io/tags/DC-DC/"/>
     
   </entry>
   
   <entry>
     <title>3-6S 双路 BEC 智能分电板设计</title>
-    <link href="https://passengerdong.github.io/projects/3-6s-smart-power-distribution-board/"/>
-    <id>https://passengerdong.github.io/projects/3-6s-smart-power-distribution-board/</id>
+    <link href="https://dongjingnan-nexthub.github.io/projects/3-6s-smart-power-distribution-board/"/>
+    <id>https://dongjingnan-nexthub.github.io/projects/3-6s-smart-power-distribution-board/</id>
     <published>2026-09-18T12:00:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -123,19 +123,19 @@
     
     
     
-    <category term="电源管理" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86/"/>
+    <category term="电源管理" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86/"/>
     
     
-    <category term="WCH" scheme="https://passengerdong.github.io/tags/WCH/"/>
+    <category term="WCH" scheme="https://dongjingnan-nexthub.github.io/tags/WCH/"/>
     
-    <category term="电源管理" scheme="https://passengerdong.github.io/tags/%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86/"/>
+    <category term="电源管理" scheme="https://dongjingnan-nexthub.github.io/tags/%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86/"/>
     
   </entry>
   
   <entry>
     <title>AXDR-L 无刷驱动程序阶段总结</title>
-    <link href="https://passengerdong.github.io/articles/axdr-l-brushless-driver-summary/"/>
-    <id>https://passengerdong.github.io/articles/axdr-l-brushless-driver-summary/</id>
+    <link href="https://dongjingnan-nexthub.github.io/articles/axdr-l-brushless-driver-summary/"/>
+    <id>https://dongjingnan-nexthub.github.io/articles/axdr-l-brushless-driver-summary/</id>
     <published>2026-09-17T12:30:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -146,21 +146,21 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
     
-    <category term="ST" scheme="https://passengerdong.github.io/tags/ST/"/>
+    <category term="ST" scheme="https://dongjingnan-nexthub.github.io/tags/ST/"/>
     
-    <category term="FOC" scheme="https://passengerdong.github.io/tags/FOC/"/>
+    <category term="FOC" scheme="https://dongjingnan-nexthub.github.io/tags/FOC/"/>
     
-    <category term="Simulink" scheme="https://passengerdong.github.io/tags/Simulink/"/>
+    <category term="Simulink" scheme="https://dongjingnan-nexthub.github.io/tags/Simulink/"/>
     
   </entry>
   
   <entry>
     <title>基于 STM32G4 平台的无刷驱动 FOC 电流环与速度环闭环控制</title>
-    <link href="https://passengerdong.github.io/articles/axdr-x7-speedloop-pid-current-loop/"/>
-    <id>https://passengerdong.github.io/articles/axdr-x7-speedloop-pid-current-loop/</id>
+    <link href="https://dongjingnan-nexthub.github.io/articles/axdr-x7-speedloop-pid-current-loop/"/>
+    <id>https://dongjingnan-nexthub.github.io/articles/axdr-x7-speedloop-pid-current-loop/</id>
     <published>2026-09-15T05:00:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -173,21 +173,21 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
     
-    <category term="ST" scheme="https://passengerdong.github.io/tags/ST/"/>
+    <category term="ST" scheme="https://dongjingnan-nexthub.github.io/tags/ST/"/>
     
-    <category term="FOC" scheme="https://passengerdong.github.io/tags/FOC/"/>
+    <category term="FOC" scheme="https://dongjingnan-nexthub.github.io/tags/FOC/"/>
     
-    <category term="Simulink" scheme="https://passengerdong.github.io/tags/Simulink/"/>
+    <category term="Simulink" scheme="https://dongjingnan-nexthub.github.io/tags/Simulink/"/>
     
   </entry>
   
   <entry>
     <title>21 届智能车疯狂电路组全集成开发板</title>
-    <link href="https://passengerdong.github.io/projects/smartcar-integrated-board/"/>
-    <id>https://passengerdong.github.io/projects/smartcar-integrated-board/</id>
+    <link href="https://dongjingnan-nexthub.github.io/projects/smartcar-integrated-board/"/>
+    <id>https://dongjingnan-nexthub.github.io/projects/smartcar-integrated-board/</id>
     <published>2026-08-31T12:25:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -202,17 +202,17 @@
     
     
     
-    <category term="嵌入式系统" scheme="https://passengerdong.github.io/categories/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/"/>
+    <category term="嵌入式系统" scheme="https://dongjingnan-nexthub.github.io/categories/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/"/>
     
     
-    <category term="Infineon" scheme="https://passengerdong.github.io/tags/Infineon/"/>
+    <category term="Infineon" scheme="https://dongjingnan-nexthub.github.io/tags/Infineon/"/>
     
   </entry>
   
   <entry>
     <title>STC8051U 学习型无刷电调</title>
-    <link href="https://passengerdong.github.io/projects/ai8051u-brushless-esc-zf/"/>
-    <id>https://passengerdong.github.io/projects/ai8051u-brushless-esc-zf/</id>
+    <link href="https://dongjingnan-nexthub.github.io/projects/ai8051u-brushless-esc-zf/"/>
+    <id>https://dongjingnan-nexthub.github.io/projects/ai8051u-brushless-esc-zf/</id>
     <published>2026-08-16T12:30:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -226,19 +226,19 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
     
-    <category term="STC" scheme="https://passengerdong.github.io/tags/STC/"/>
+    <category term="STC" scheme="https://dongjingnan-nexthub.github.io/tags/STC/"/>
     
-    <category term="BLDC" scheme="https://passengerdong.github.io/tags/BLDC/"/>
+    <category term="BLDC" scheme="https://dongjingnan-nexthub.github.io/tags/BLDC/"/>
     
   </entry>
   
   <entry>
     <title>基于 AI8051U 的四合一电调</title>
-    <link href="https://passengerdong.github.io/projects/ai8051u-4in1-esc/"/>
-    <id>https://passengerdong.github.io/projects/ai8051u-4in1-esc/</id>
+    <link href="https://dongjingnan-nexthub.github.io/projects/ai8051u-4in1-esc/"/>
+    <id>https://dongjingnan-nexthub.github.io/projects/ai8051u-4in1-esc/</id>
     <published>2026-08-01T12:20:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -253,21 +253,21 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
     
-    <category term="STC" scheme="https://passengerdong.github.io/tags/STC/"/>
+    <category term="STC" scheme="https://dongjingnan-nexthub.github.io/tags/STC/"/>
     
-    <category term="BLDC" scheme="https://passengerdong.github.io/tags/BLDC/"/>
+    <category term="BLDC" scheme="https://dongjingnan-nexthub.github.io/tags/BLDC/"/>
     
-    <category term="AM32" scheme="https://passengerdong.github.io/tags/AM32/"/>
+    <category term="AM32" scheme="https://dongjingnan-nexthub.github.io/tags/AM32/"/>
     
   </entry>
   
   <entry>
     <title>STC 四合一电调</title>
-    <link href="https://passengerdong.github.io/projects/stc-4in1-esc/"/>
-    <id>https://passengerdong.github.io/projects/stc-4in1-esc/</id>
+    <link href="https://dongjingnan-nexthub.github.io/projects/stc-4in1-esc/"/>
+    <id>https://dongjingnan-nexthub.github.io/projects/stc-4in1-esc/</id>
     <published>2026-05-15T12:15:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -282,19 +282,19 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
     
-    <category term="STC" scheme="https://passengerdong.github.io/tags/STC/"/>
+    <category term="STC" scheme="https://dongjingnan-nexthub.github.io/tags/STC/"/>
     
-    <category term="BLDC" scheme="https://passengerdong.github.io/tags/BLDC/"/>
+    <category term="BLDC" scheme="https://dongjingnan-nexthub.github.io/tags/BLDC/"/>
     
   </entry>
   
   <entry>
     <title>CYT4BB7 开源飞控</title>
-    <link href="https://passengerdong.github.io/projects/cyt4bb7-flight-controller/"/>
-    <id>https://passengerdong.github.io/projects/cyt4bb7-flight-controller/</id>
+    <link href="https://dongjingnan-nexthub.github.io/projects/cyt4bb7-flight-controller/"/>
+    <id>https://dongjingnan-nexthub.github.io/projects/cyt4bb7-flight-controller/</id>
     <published>2026-05-07T12:10:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -309,17 +309,17 @@
     
     
     
-    <category term="嵌入式系统" scheme="https://passengerdong.github.io/categories/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/"/>
+    <category term="嵌入式系统" scheme="https://dongjingnan-nexthub.github.io/categories/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/"/>
     
     
-    <category term="Infineon" scheme="https://passengerdong.github.io/tags/Infineon/"/>
+    <category term="Infineon" scheme="https://dongjingnan-nexthub.github.io/tags/Infineon/"/>
     
   </entry>
   
   <entry>
     <title>有刷电机的无感驱动：基于换相纹波与电压尖峰的测速思路</title>
-    <link href="https://passengerdong.github.io/articles/brushed-dc-motor-sensorless-speed/"/>
-    <id>https://passengerdong.github.io/articles/brushed-dc-motor-sensorless-speed/</id>
+    <link href="https://dongjingnan-nexthub.github.io/articles/brushed-dc-motor-sensorless-speed/"/>
+    <id>https://dongjingnan-nexthub.github.io/articles/brushed-dc-motor-sensorless-speed/</id>
     <published>2026-04-08T12:00:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -332,19 +332,19 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
     
-    <category term="TI" scheme="https://passengerdong.github.io/tags/TI/"/>
+    <category term="TI" scheme="https://dongjingnan-nexthub.github.io/tags/TI/"/>
     
-    <category term="有刷电机" scheme="https://passengerdong.github.io/tags/%E6%9C%89%E5%88%B7%E7%94%B5%E6%9C%BA/"/>
+    <category term="有刷电机" scheme="https://dongjingnan-nexthub.github.io/tags/%E6%9C%89%E5%88%B7%E7%94%B5%E6%9C%BA/"/>
     
   </entry>
   
   <entry>
     <title>Q 车模独轮主板</title>
-    <link href="https://passengerdong.github.io/projects/q-car-unicycle-board/"/>
-    <id>https://passengerdong.github.io/projects/q-car-unicycle-board/</id>
+    <link href="https://dongjingnan-nexthub.github.io/projects/q-car-unicycle-board/"/>
+    <id>https://dongjingnan-nexthub.github.io/projects/q-car-unicycle-board/</id>
     <published>2025-07-16T12:05:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -359,17 +359,17 @@
     
     
     
-    <category term="嵌入式系统" scheme="https://passengerdong.github.io/categories/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/"/>
+    <category term="嵌入式系统" scheme="https://dongjingnan-nexthub.github.io/categories/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/"/>
     
     
-    <category term="Infineon" scheme="https://passengerdong.github.io/tags/Infineon/"/>
+    <category term="Infineon" scheme="https://dongjingnan-nexthub.github.io/tags/Infineon/"/>
     
   </entry>
   
   <entry>
     <title>基于 DRV8701 的双路有刷电机驱动</title>
-    <link href="https://passengerdong.github.io/projects/drv8701-motor-driver/"/>
-    <id>https://passengerdong.github.io/projects/drv8701-motor-driver/</id>
+    <link href="https://dongjingnan-nexthub.github.io/projects/drv8701-motor-driver/"/>
+    <id>https://dongjingnan-nexthub.github.io/projects/drv8701-motor-driver/</id>
     <published>2024-05-22T12:00:00.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -383,19 +383,19 @@
     
     
     
-    <category term="电机驱动" scheme="https://passengerdong.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
+    <category term="电机驱动" scheme="https://dongjingnan-nexthub.github.io/categories/%E7%94%B5%E6%9C%BA%E9%A9%B1%E5%8A%A8/"/>
     
     
-    <category term="TI" scheme="https://passengerdong.github.io/tags/TI/"/>
+    <category term="TI" scheme="https://dongjingnan-nexthub.github.io/tags/TI/"/>
     
-    <category term="有刷电机" scheme="https://passengerdong.github.io/tags/%E6%9C%89%E5%88%B7%E7%94%B5%E6%9C%BA/"/>
+    <category term="有刷电机" scheme="https://dongjingnan-nexthub.github.io/tags/%E6%9C%89%E5%88%B7%E7%94%B5%E6%9C%BA/"/>
     
   </entry>
   
   <entry>
     <title>使用 Hexo 搭建个人博客</title>
-    <link href="https://passengerdong.github.io/2023/10/28/%E4%BD%BF%E7%94%A8hexo%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/"/>
-    <id>https://passengerdong.github.io/2023/10/28/%E4%BD%BF%E7%94%A8hexo%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</id>
+    <link href="https://dongjingnan-nexthub.github.io/2023/10/28/%E4%BD%BF%E7%94%A8hexo%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/"/>
+    <id>https://dongjingnan-nexthub.github.io/2023/10/28/%E4%BD%BF%E7%94%A8hexo%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</id>
     <published>2023-10-28T07:22:32.000Z</published>
     <updated>2026-09-21T16:00:00.000Z</updated>
     
@@ -409,14 +409,14 @@
     
     
     
-    <category term="IT与Web" scheme="https://passengerdong.github.io/categories/IT%E4%B8%8EWeb/"/>
+    <category term="IT与Web" scheme="https://dongjingnan-nexthub.github.io/categories/IT%E4%B8%8EWeb/"/>
     
     
-    <category term="Hexo" scheme="https://passengerdong.github.io/tags/Hexo/"/>
+    <category term="Hexo" scheme="https://dongjingnan-nexthub.github.io/tags/Hexo/"/>
     
-    <category term="GitHub" scheme="https://passengerdong.github.io/tags/GitHub/"/>
+    <category term="GitHub" scheme="https://dongjingnan-nexthub.github.io/tags/GitHub/"/>
     
-    <category term="静态站点" scheme="https://passengerdong.github.io/tags/%E9%9D%99%E6%80%81%E7%AB%99%E7%82%B9/"/>
+    <category term="静态站点" scheme="https://dongjingnan-nexthub.github.io/tags/%E9%9D%99%E6%80%81%E7%AB%99%E7%82%B9/"/>
     
   </entry>
   
