@@ -511,6 +511,10 @@ html:not(.js) .archive-loader { display: none; }
 .post-meta a:hover { border-color: var(--blue); color: var(--blue); }
 .post-cover { max-width: 1100px; margin: 48px 0 0; border: 1px solid var(--line); background: var(--paper-strong); }
 .post-cover img { width: 100%; max-height: 520px; object-fit: cover; }
+.card-image.board-card { height: auto; aspect-ratio: 3 / 2; }
+.post-cover.board-cover { max-width: 780px; margin-inline: auto; }
+.board-photo { display: block; cursor: zoom-in; }
+.board-photo img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .post-cover figcaption { padding: 11px 15px; color: var(--muted); font-family: var(--mono); font-size: .6rem; letter-spacing: .08em; }
 .post-layout { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: clamp(35px, 9vw, 130px); align-items: start; margin-top: 62px; }
 .post-content {
