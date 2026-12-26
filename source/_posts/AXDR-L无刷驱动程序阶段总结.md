@@ -12,7 +12,7 @@ article: true
 comments: true
 permalink: articles/axdr-l-brushless-driver-summary/
 ---
-这篇文章单独复盘 AXDR_L 无刷驱动程序，而不是再从头讲一遍 FOC 理论。当前工程源地址是 `C:\Users\35053\Desktop\Class\控制设计\AxDr_L\3.AXDR_X7_Speedloop`。它的目标很明确：把 X7/Simulink 里的速度环和电流环思路，落到 AXDR-L 功率板、STM32G474、DJI M2006 减速无刷电机和 MT6816 磁编码器组成的实机平台上。
+这篇文章单独复盘 AXDR_L 无刷驱动程序，而不是再从头讲一遍 FOC 理论。对应工程目录为 `AxDr_L\3.AXDR_X7_Speedloop`。它的目标很明确：把 X7/Simulink 里的速度环和电流环思路，落到 AXDR-L 功率板、STM32G474、DJI M2006 减速无刷电机和 MT6816 磁编码器组成的实机平台上。
 
 <!-- more -->
 

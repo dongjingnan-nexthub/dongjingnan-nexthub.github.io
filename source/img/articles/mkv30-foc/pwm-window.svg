@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="label"><title id="label">一个 PWM 周期里的采样窗口</title><g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="960" height="410" fill="#f7fafc" rx="0"/>
+<rect x="38" y="33" width="12" height="20" fill="#087669" rx="2"/>
+<text x="65" y="51" text-anchor="start" font-size="21" fill="#087669" font-weight="700">MKV30   /   FTM0 + PDB0     •     10 kHz</text>
+<text x="38" y="103" text-anchor="start" font-size="34" fill="#142b42" font-weight="700">一个 PWM 周期里的采样窗口</text>
+<rect x="362.4" y="143" width="235.20000000000005" height="148" fill="#d9eee8" rx="4"/>
+<path d="M362.4 143 L362.4 293" fill="none" stroke="#087669" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="362.4" y="326" text-anchor="middle" font-size="24" fill="#087669" font-weight="700">36 μs</text>
+<path d="M597.6 143 L597.6 293" fill="none" stroke="#087669" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="597.6" y="326" text-anchor="middle" font-size="24" fill="#087669" font-weight="700">64 μs</text>
+<text x="60.0" y="326" text-anchor="middle" font-size="23" fill="#4a6174" font-weight="500">0</text>
+<text x="900.0" y="326" text-anchor="end" font-size="23" fill="#4a6174" font-weight="500">100 μs</text>
+<path d="M60 291 L900 291" fill="none" stroke="#4a6174" stroke-width="2" stroke-dasharray="none"/>
+<polyline fill="none" stroke="#265fc2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="60.00,250.00 362.40,250.00 362.40,180.00 597.60,180.00 597.60,250.00 900.00,250.00"/>
+<text x="63" y="226" text-anchor="start" font-size="25" fill="#265fc2" font-weight="700">低侧指令</text>
+<path d="M406.5 135 L406.5 292" fill="none" stroke="#ad480d" stroke-width="4" stroke-dasharray="none"/>
+<path d="M406.5 137 L612 137" fill="none" stroke="#ad480d" stroke-width="2" stroke-dasharray="none"/>
+<text x="625" y="145" text-anchor="start" font-size="25" fill="#ad480d" font-weight="700">PDB 请求  41.25 μs</text>
+<text x="506" y="235" text-anchor="middle" font-size="26" fill="#087669" font-weight="700">28 μs</text>
+<text x="40" y="378" text-anchor="start" font-size="23" fill="#4a6174" font-weight="500">高侧指令 72%    /    阴影为低侧指令区间，未扣除死区和转换延迟</text>
+</g></svg>
