@@ -13,7 +13,7 @@ reward: false
 
 ## 站外入口
 
-- [GitHub](https://github.com/PassengerDong)
+- [GitHub](https://github.com/dongjingnan-nexthub)
 - [立创开源硬件平台](https://oshwhub.com/pessenger)
 - [Email](mailto:setupcard@foxmail.com)
 

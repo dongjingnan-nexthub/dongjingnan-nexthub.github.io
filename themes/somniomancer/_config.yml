@@ -21,7 +21,7 @@ hero:
 
 utterances:
   enable: true
-  repo: PassengerDong/PassengerDong.github.io
+  repo: dongjingnan-nexthub/dongjingnan-nexthub.github.io
   issue_term: pathname
   label: comment
   theme: github-light

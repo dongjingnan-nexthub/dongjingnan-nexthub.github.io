@@ -16,7 +16,7 @@ profile:
       note: "ABOUT / PROFILE"
       external: false
     - label: "GITHUB"
-      href: "https://github.com/PassengerDong"
+      href: "https://github.com/dongjingnan-nexthub"
       note: "CODE / NOTES"
       external: true
     - label: "OSHWHUB"
@@ -251,4 +251,4 @@ contact:
   title: "把项目资料发给我，我可以继续替你填充"
   description: "建议每个项目给我：项目名、目标、你负责的部分、技术栈、2-3 个结果指标、仓库/OSHWHub/文章链接、图片或视频截图。"
   email: "setupcard@foxmail.com"
-  github: "https://github.com/PassengerDong"
+  github: "https://github.com/dongjingnan-nexthub"

@@ -65,7 +65,7 @@ nav:
     Projects: /projects
     About: /about
     # these will be automatically be an icon
-    GitHub: https://github.com/PassengerDong
+    GitHub: https://github.com/dongjingnan-nexthub
     CodePen: https://codepen.io/
     Patreon: https://www.patreon.com/
     Mastodon: https://noc.social/
@@ -97,7 +97,7 @@ footer:
   # the title
   Me:
     # items
-    GitHub: https://github.com/PassengerDong
+    GitHub: https://github.com/dongjingnan-nexthub
     # CodePen: https://codepen.io/mrwillcom
     # Patreon: https://www.patreon.com/MrWillCom
     # Mastodon: https://noc.social/@MrWillCom

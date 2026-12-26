@@ -1,7 +1,7 @@
 param(
-    [string]$RemoteUrl = "https://github.com/PassengerDong/PassengerDong.github.io.git",
+    [string]$RemoteUrl = "https://github.com/dongjingnan-nexthub/dongjingnan-nexthub.github.io.git",
     [string]$DeployBranch = "master",
-    [string]$SourceBranch = "master",
+    [string]$SourceBranch = "source",
     [string]$Message = "Update blog $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')",
     [switch]$PushSource,
     [switch]$SkipSourcePush,
