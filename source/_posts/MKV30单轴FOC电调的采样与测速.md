@@ -19,6 +19,10 @@ summary: 同一段 4 秒的编码器记录，板上转速在 19～40 rpm 之间�
 
 <!-- more -->
 
+<a class="board-photo" href="/img/articles/mkv30-foc/board.jpg"><img style="object-position: 50% 35%" src="/img/articles/mkv30-foc/board.jpg" alt="手持 MKV30 单轴 FOC 电调，M1、M2、M3 三相输出与 R010 采样电阻"></a>
+
+[查看 MKV30 项目、信号连接图与控制核心源码](/projects/mkv30-foc/) · [查看实物原图](/img/articles/mkv30-foc/board.jpg)
+
 ## 一块板上，三条时间线
 
 这套单轴板用的是 **MKV30F64VFM10 + DRV8323H + MT6816**。驱动器提供三相栅极驱动和电流放大，磁编码器通过 SPI 返回 14 位单圈位置。和我之前做的[六步无感电调](/articles/mcxa153-am32-bemf-timing/)不同，这里转子静止时也能读到机械角。要把它用到电流环里，还要确定相序、旋转方向和电角度零点。

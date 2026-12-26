@@ -67,7 +67,7 @@ block content
       .metric-rail
         each metric in metrics.slice(0, 3)
           .metric
-            strong= metric.value
+            strong= metric.count === 'articles' ? articles.length : metric.value
             span= metric.label
         .metric
           strong= projects.length
@@ -82,9 +82,9 @@ block content
         each project, index in projects.slice(0, 6)
           a.project-card.reveal(href=url_for(project.path))
             .card-number= String(index + 1).padStart(2, '0')
-            .card-image
+            .card-image(class=project.board_focus ? 'board-card' : '')
               if project.cover_image
-                img(src=project.cover_image, alt=project.title || 'Project cover', loading='lazy')
+                img(src=project.cover_image, alt=project.title || 'Project cover', loading='lazy', style=project.board_focus ? 'object-position: 50% ' + project.board_focus : null)
               else
                 .image-placeholder
                   span SECTION

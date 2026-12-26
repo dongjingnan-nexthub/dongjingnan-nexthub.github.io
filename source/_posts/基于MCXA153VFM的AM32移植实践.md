@@ -10,11 +10,11 @@ tags:
 article: true
 comments: true
 permalink: articles/am32-mcxa153vfm-esc-port/
-summary: 以 A153 固件源码为主线，记录 AM32 在 MCXA153VFM 上的输入捕获、六步换相、FlexPWM、ADC 与 Flash 适配；样机已落地，负载测试尚未进行。
+summary: 记录 AM32 在 MCXA153VFM 上的输入捕获、六步换相、FlexPWM、ADC 与 Flash 适配，补充轻载测试进展和开源工程入口。
 ---
 把 AM32 移植到一颗新的 MCU，工作重点不是改几个芯片宏，而是把固件依赖的实时外设重新接起来：输入信号要能准确解码，三相 PWM 要符合目标芯片的通道结构，反电动势过零事件要能推进换相，ADC 数据和参数存储也要进入 AM32 原有的控制流程。
 
-本文围绕工程中的 `CUSTOM_A153VFM` target 展开。MCXA153VFM 样板已经制作出来，固件也已在实物板上落地运行；负载测试还没有做，因此本文不讨论额定电流、持续功率、效率或温升指标。文章中的控制逻辑和软件引脚配置以现有源码为准，原理图元件标注只作为设计阶段的记录，不据此断言实际焊接器件的型号或连接状态。
+本文围绕工程中的 `CUSTOM_A153VFM` target 展开。10 月 23 日整理这篇移植记录时，固件已在样板上运行。10 月 28 日的[立创开源工程](https://oshwhub.com/pessenger/project_bvyiavdv)补充了轻载测试结果。原理图、PCB、BOM 和 HEX 固件入口已汇总到 [MCXA153 项目页](/projects/mcxa153-am32/)。
 
 ![MCXA153VFM AM32 电调实物正面](/img/articles/NXP_AM32.jpg)
 
@@ -145,7 +145,7 @@ A153 Flash 擦除扇区为 8 KiB，编程页为 128 B。`eeprom.c` 使用 ROM Fl
 Bootloader：mingw32-make -B ARM_SDK_PREFIX=arm-none-eabi- AM32_A153_BOOTLOADER_PB2
 ```
 
-构建成功说明 A153 适配层、链接布局和镜像整理可以形成固件产物；它本身不等价于负载能力或器件热性能的证明。当前实物样板已经落地并运行 AM32 固件，负载测试尚未完成，因此本文不标注额定电流或持续功率。
+样机后续完成轻载测试，已测电机的 KV 值覆盖 800～8000 KV。其中一次测试采用 3 × 1 μF 电容配置。以上记录只对应已测型号和工况，尚不能据此标注额定电流、持续功率或温升指标。
 
 
 这次移植的技术核心，是让 AM32 原有的控制状态机继续工作，同时在 MCXA153VFM 上重建它依赖的输入捕获、DMA、比较器过零、定时换相、互补 PWM、ADC 和 Flash 参数存储路径。样机已经从源码走到实物运行；硬件型号按实际焊接清单核实，性能指标则以负载测试数据为准。

@@ -27,9 +27,14 @@ block content
           each tag in postTags.slice(0, 5)
             a(href=url_for(tag.path))= tag.name
     if hasCover
-      figure.post-cover.reveal
-        img(src=hasCover, alt=page.title || 'Article cover', loading='eager')
-        figcaption FIGURE / 01 · SOURCE IMAGE FROM THE ORIGINAL RECORD
+      figure.post-cover.reveal(class=page.board_focus ? 'board-cover' : '')
+        if page.board_focus
+          a.board-photo(href=hasCover)
+            img(src=hasCover, alt=page.title, loading='eager', style='object-position: 50% ' + page.board_focus)
+          figcaption= page.cover_caption + ' · 点击查看原图'
+        else
+          img(src=hasCover, alt=page.title || 'Article cover', loading='eager')
+          figcaption FIGURE / 01 · SOURCE IMAGE FROM THE ORIGINAL RECORD
     .post-layout
       article.post-content
         != page.content

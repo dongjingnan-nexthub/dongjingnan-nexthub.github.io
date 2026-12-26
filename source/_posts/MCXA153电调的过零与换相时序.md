@@ -20,7 +20,9 @@ summary: 从 MCXA153 上的比较器极性和两路 CTIMER 出发，复盘另一
 
 <!-- more -->
 
-![MCXA153VFM 上运行 AM32 的电调样板](/img/articles/NXP_AM32.jpg)
+<a class="board-photo" href="/img/articles/mcxa153-bemf/board.jpg"><img style="object-position: 50% 51%" src="/img/articles/mcxa153-bemf/board.jpg" alt="MCXA153VFM 无感电调，上部控制电路和下部三组半桥"></a>
+
+[查看 MCXA153 项目](/projects/mcxa153-am32/) · [原理图、PCB 和固件](https://oshwhub.com/pessenger/project_bvyiavdv) · [查看实物原图](/img/articles/mcxa153-bemf/board.jpg)
 
 这张照片是 MCXA153 样板。下面先按 AM32 的 A153 平台代码分析时序，后半段的串口数据来自**另一块 MKV30 六步无感板**。两者都靠浮空相判断转子位置，信号接法和计时方式却不同。
 

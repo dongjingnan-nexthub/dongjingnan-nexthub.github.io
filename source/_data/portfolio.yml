@@ -29,8 +29,8 @@ profile:
       external: false
 
 metrics:
-  - value: "7"
-    label: "硬件项目"
+  - count: "articles"
+    label: "技术文章"
   - value: "4"
     label: "核心方向"
   - value: "2026"
