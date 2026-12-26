@@ -23,6 +23,8 @@ summary: 为智能车做的一块三线无感电调。用 MCXA153 的比较器�
 
 <!-- more -->
 
+[复刻这块板，直接看烧录与调参步骤](#固件烧录与首次调试) · [下载 HEX 离线检查工具](/downloads/mcxa153-am32-check-v1.zip)
+
 ## 硬件设计：用第三根相线判断转子位置
 
 ### 两相出力，一相观察
@@ -81,10 +83,93 @@ PWM 和 DShot 可以共用 P1.2 这个输入脚。普通 PWM 看的是一个脉�
 
 轻载测试用过多款电机，转速常数从 **800 KV 到 8000 KV**。其中一块样板把电容配置精简到 **3 × 1 μF** 后，仍能带动电机轻载运行。对这块小板来说，下一步要解决的是装车后急加速、急减速时的母线波动，以及持续带载时功率管的温升。
 
+## 固件烧录与首次调试
+
+这块板有两条下载通道。空白芯片上电时，还没有程序能听懂信号线上的 AM32 指令，所以第一次要从 **SWD** 写入引导程序。以后上电，引导程序先在油门信号脚上等待调参器通信，正常运行时再由主程序接管这个脚，接收 PWM 或 DShot。
+
+在[立创开源工程](https://oshwhub.com/pessenger/project_bvyiavdv)的「附件」下载 HEX。按板子现在的状态选一行，**两个文件不用连着刷**。
+
+| 手里的板子 | 用哪个文件 | 从哪里写 |
+| --- | --- | --- |
+| 新焊的空白板 | `AM32_A153VFM_CURRENT_BOOT_APP.hex`，含引导程序和主程序 | DAPLink 接 SWD，写一次即可 |
+| 已有本板配套的 AM32 Bootloader，要安装或更新主程序 | `AM32_CUSTOM_A153VFM.hex`，只含应用 | AM32 USB Linker 接信号口 |
+| 已能读出参数，只想改启动功率、提前角或方向 | 无需下载固件 | 网页读取、修改、保存 |
+
+**第一次接线先断电，拔掉电机三根相线和车上主控的信号线。** 电调由限流电源接板上的电源输入端供电。调试器、转接器都要与板子共地，切换工具前先断电。焊盘位置对照工程「设计图」里的原理图 P1 和 PCB1 查网络，别按排针方向或线色猜。
+
+### 新板第一次写入合并包
+
+**1. 找出 SWD 焊盘。** 板顶的油门排针留给后面的调参步骤。这里用支持 CMSIS-DAP 的 DAPLink，按 [NXP 调试接口定义](https://www.nxp.com/docs/zh/user-guide/UG10151.pdf#page=13)查找数据线和时钟线。下文脚号对应 [U1 的 32 引脚 HVQFN 封装](https://www.nxp.com/docs/en/data-sheet/MCXAP64M96FS3-DS.pdf#page=63)，与排针顺序无关。
+
+| DAPLink 一侧 | MCXA153VFM 一侧 |
+| --- | --- |
+| SWDIO | `P0_0`，U1 第 25 脚，调试数据 |
+| SWCLK | `P0_1`，U1 第 26 脚，调试时钟 |
+| GND | GND，公共地 |
+| VTref（如果探针有此输入） | 接板上 3.3 V 逻辑电源作电平参考。探针的 3V3 或 5V 供电输出保持悬空 |
+
+**2. 装好下载工具。** Windows 上安装 Python 3 后，把合并包和[离线检查工具（ZIP）](/downloads/mcxa153-am32-check-v1.zip)里的 `check_am32.py` 放在同一目录。在这个目录打开 PowerShell，首次使用时运行下面三条命令，安装 [pyOCD 和芯片支持包](https://pyocd.io/docs/target_support.html)。
+
+```powershell
+python -m pip install pyocd intelhex
+python -m pyocd pack update
+python -m pyocd pack install mcxa153vfm
+```
+
+**3. 检查型号、探针和文件。** 接好 DAPLink，给电调上电。下面三条命令分别检查电脑有没有芯片支持包、能否看到调试器、合并包里有没有两张向量表。
+
+```powershell
+python -m pyocd list --targets --name mcxa153vfm
+python -m pyocd list
+python check_am32.py AM32_A153VFM_CURRENT_BOOT_APP.hex --expect combined
+```
+
+第一条应列出 `mcxa153vfm`，第二条应列出要用的 DAPLink。第三条会离线检查 HEX 校验和、地址和复位入口。应看到 Bootloader 在 `0x0000`、App 在 `0x4000`，最后显示 `[combined]`。检查失败时先核对下载的附件。脚本本身不会连接电调，也不会写入芯片。
+
+**4. 写入新板。** 只保留当前这一个调试器，确认合并包来自上面的工程后，再单独执行下面这条命令。HEX 已带绝对地址，不需要另填偏移量。
+
+```powershell
+python -m pyocd flash --no-config -t mcxa153vfm -f 1000000 -O dap_protocol=swd -O auto_unlock=false -e sector --format hex AM32_A153VFM_CURRENT_BOOT_APP.hex
+```
+
+**5. 读回比较。** 写入完成且没有报错后，保持 SWD 连接。用 [pyOCD 的 savemem 命令](https://pyocd.io/docs/command_reference.html)从地址 0 读出引导区和应用区，跳过 `0xE000` 开始的参数区。首次使用下例时，目录里应当没有 `readback.bin`。先确认命令提示已保存 57344 字节，再运行第二行。重试时两行换用同一个新文件名，以免读到上一次的结果。
+
+```powershell
+python -m pyocd commander --no-config -t mcxa153vfm -f 1000000 -O dap_protocol=swd -O auto_unlock=false -c "savemem 0 0xE000 readback.bin"
+python check_am32.py AM32_A153VFM_CURRENT_BOOT_APP.hex --expect combined --readback readback.bin
+```
+
+看到「读回一致」后，断电、拆下 DAPLink。合并包已经包含主程序，接下来用网页读一次参数即可。
+
+### 从油门信号口连接 AM32 调参器
+
+1. 准备支持 AM32 单线半双工通信的 **USB Linker**。它的信号端接电调油门输入 `P1_2`（也写作 `P1.2`，U1 第 31 脚），GND 接 GND。板子仍从电源输入端供电。DAPLink 的虚拟串口和普通串口的独立 TX、RX 不能直接代替这根单线接口。
+2. 在电脑上用 Chrome 或 Edge 打开 [AM32 网页调参器](https://am32.ca/configurator)。关闭占用串口的软件，在 `Port select` 选择 Linker 的串口，直连单块电调时选 `Direct`。给电调上电，点击 `Connect`，若未自动读取再点 `Read`。
+3. 看到电调的固件信息和参数后，先用 `Save config` 把当前配置备份到电脑。调参时用 `Save` 写回电调，等保存完成后再断电重连，用 `Read` 核对刚才改过的数值。
+
+### 已有引导程序，单独升级应用
+
+只装了本板配套 Bootloader 的板子也从这里安装主程序。先按上节接好 Linker，等调参器识别到目标电调。已有应用时先备份参数。
+
+1. 从工程附件取出 `AM32_CUSTOM_A153VFM.hex`。可在电脑上执行 `python check_am32.py AM32_CUSTOM_A153VFM.hex --expect app`，结果应为 `[app]`，应用从 `0x4000` 开始。
+2. 点 `Flash firmware`，切到 `Local`，选中这块电调和刚才的应用 HEX。不要选合并包，也不要在 Bootloader 页写应用。若提示板型或布局不符，停下来核对文件，保留布局检查。
+3. 点 `Start flash`，等待写入完成。期间保持供电和 USB 连接。完成后断电再上电，重新连接，读取固件信息，核对转向、启动功率和刹车设置。
+
+### 通了串口却读不到电调，先查哪里
+
+| 现象 | 优先检查 |
+| --- | --- |
+| pyOCD 能列出探针，却连不上芯片 | 列出的是 USB 调试器。核对板上 3.3 V、共地、SWDIO 和 SWCLK，再检查是否有别的调试软件占用探针。 |
+| 网页有串口，读不到电调 | 串口属于 Linker。检查电调独立供电、共地、`P1_2` 和 `Direct`。确认没有写入任务后，给电调重新上电并立即连接。空白板先走 SWD。 |
+| 误把单独的应用写进空白板 | `0x0000` 缺少引导程序。回到新板步骤，经 SWD 写入合并包。 |
+| 读回一致、网页能调参，上电却没提示音 | 提示音靠电机绕组发出。电机断开时，以读回结果和断电重连后能否读到参数为准。 |
+
+最后断电，拔掉 Linker，再接回电机和主控。固定好电机，卸下桨叶或让驱动轮悬空，主控先保持零油门。解锁后用小油门检查启动、方向和回零停转，确认正常再装车。
+
 ## 项目资料
 
 [立创开源工程：原理图、PCB、BOM 与 HEX 固件](https://oshwhub.com/pessenger/project_bvyiavdv) · [AM32 上游 A153 平台源码](https://github.com/am32-firmware/AM32/tree/86cf1e55e56c7e7e622d01ba6855905504f15105/Mcu/a153)
 
-立创工程的设计图页签下是原理图 P1 和 PCB1。附件中的 `AM32_A153VFM_CURRENT_BOOT_APP.hex` 包含引导程序和应用，`AM32_CUSTOM_A153VFM.hex` 是单独的应用固件。
+原理图 P1 和 PCB1 在「设计图」页签下，合并包和单独的应用固件在「附件」中。
 
 [外设移植与 Flash 布局](/articles/am32-mcxa153vfm-esc-port/) · [过零判定与换相时序详解](/articles/mcxa153-am32-bemf-timing/)
